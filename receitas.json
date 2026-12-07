@@ -5,7 +5,7 @@
     "categoria": "Almoço",
     "nota": 5,
     "tempo": "60 min",
-    "imagem": "/src/assets/lasanha.jpg",
+    "imagem": "lasanha.jpg",
     "ingredientes": [
       "500g de massa para lasanha",
       "500g de carne moída",
@@ -20,7 +20,7 @@
     "categoria": "Sobremesa",
     "nota": 4,
     "tempo": "45 min",
-    "imagem": "/src/assets/bolo.png",
+    "imagem": "bolo.png",
     "ingredientes": [
       "2 xícaras de farinha",
       "1 xícara de chocolate em pó",
@@ -35,7 +35,7 @@
     "categoria": "Almoço",
     "nota": 5,
     "tempo": "35 min",
-    "imagem": "/src/assets/panqueca.jpg",
+   "imagem": "panqueca.jpg",
     "ingredientes": [
       "2 ovos",
       "2 xícaras de leite",
@@ -50,7 +50,7 @@
     "categoria": "Sobremesa",
     "nota": 4,
     "tempo": "40 min",
-    "imagem": "/src/assets/torta.webp",
+  "imagem": "torta.webp",
     "ingredientes": [
       "200g de biscoito",
       "100g de manteiga",
@@ -65,7 +65,7 @@
     "categoria": "Jantar",
     "nota": 5,
     "tempo": "40 min",
-    "imagem": "/src/assets/risoto.jfif",
+   "imagem": "risoto.jfif",
     "ingredientes": [
       "2 xícaras de arroz",
       "1 cenoura",
@@ -80,7 +80,7 @@
     "categoria": "Doces",
     "nota": 5,
     "tempo": "20 min",
-    "imagem": "/src/assets/brigadeiro.png",
+"imagem": "brigadeiro.png",
     "ingredientes": [
       "1 lata de leite condensado",
       "2 colheres de chocolate",
